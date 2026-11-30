@@ -1,18 +1,29 @@
-name: Build APK
-on: [push, workflow_dispatch]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-      - name: Build
-        run: chmod +x gradlew && ./gradlew assembleDebug --stacktrace
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/*.apk
+{
+  "project_info": {
+    "project_number": "580917747219",
+    "project_id": "deep-cde5a",
+    "storage_bucket": "deep-cde5a.firebasestorage.app"
+  },
+  “客户”： [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580917747219:android:7a2a2d9e2f060cd786a9e6",
+        "android_client_info": {
+          "package_name": "me.rerere.rikkahub.touch.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          “current_key”：“AIzaSyChHrt1yzMcOdvS9zQd2aGSL1_nWaA-vsY”
+        }
+      ],
+      "服务": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
